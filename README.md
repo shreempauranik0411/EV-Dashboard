@@ -1,7 +1,7 @@
 # 🌿 Green Analytics – Electric Vehicle Dashboard
 
 ## 📌 Project Overview
-Green Analytics is an interactive Power BI dashboard designed to analyze Electric Vehicle (EV) adoption, charging infrastructure, and fuel transition trends across India.
+Green Analytics is an interactive Power BI dashboard designed to analyze Electric Vehicle (EV) adoption, charging infrastructure, and fuel transition trends across India. The dashboard provides insights through interactive visualizations to understand the growth of electric vehicles and the development of charging infrastructure.
 
 ## 🎯 Project Objectives
 - Analyze EV adoption trends across India.
@@ -37,10 +37,25 @@ Overview of key KPIs including Total EVs, Total Range, Charging Stations, CO₂ 
 - State-wise fuel consumption
 - Fuel consumption analysis
 
+## 📸 Dashboard Screenshots
+
+### Home Page
+![Home](screenshots/home.png)
+
+### EV Adoption
+![EV Adoption](screenshots/ev_adoption.png)
+
+### Charging Ecosystem
+![Charging](screenshots/charging_ecosystem.png)
+
+### Fuel Transition Impact
+![Fuel Transition](screenshots/fuel_transition_impact.png)
+
+
 ## 📁 Project Files
 - Power BI dashboard (.pbix)
 - Dataset (.xlsx)
-- Dashboard screenshots
+- Screenshots
 
 ## 🚀 How to Use
 1. Download the PBIX file.
